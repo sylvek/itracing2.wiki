@@ -1,1 +1,1 @@
-feel free to participate and/or [donate (PayPal)](paypal.me/SylvainMaucourt)
+feel free to participate and/or [donate (PayPal)](http://paypal.me/SylvainMaucourt)
