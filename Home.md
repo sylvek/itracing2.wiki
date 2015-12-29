@@ -19,7 +19,7 @@ Allows you to link your device with your smartphone in "background". Means that,
 With this option, you'll use all action from you device without itracing2 launched. (like simple click, double click, link-loss). Especially for the third option (link-loss) the permanent link with you phone (provided by this option) is necessary.
 
 ### ring your device
-Allows you to ring you device (after the bonding is done) until you click a second time to stop it. _(some devices stops alone after 20 seconds)_
+Allows you to ring you device (after the bonding is done) until you click a second time to stop it. _(some devices stop alone after 20 seconds)_
 
 ## battery level
 A percent value that gives a battery health indication
