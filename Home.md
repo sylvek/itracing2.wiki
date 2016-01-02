@@ -14,9 +14,9 @@ If your bluetooth device contains a correct name, it will be bonded automaticall
 
 ## Options
 
-### background link
-Allows you to link your device with your smartphone in "background". Means that, **you are not required to open itracing2** to use your device. Important, when the bluetooth feature is enabled (on boot or manually), all devices with "background link" will be bonded.
-With this option, you'll use all action from you device without itracing2 launched. (like simple click, double click, link-loss). Especially for the third option (link-loss) the permanent link with you phone (provided by this option) is necessary.
+### allways-on (background link)
+Allows you to link your device with your smartphone in "background". Means that, **you are not required to open itracing2** to use your device. Important, when the bluetooth feature is enabled (on boot or manually), all devices with this option will be bonded.
+With this option, you'll use all action from you device without itracing2 launched. (like simple click, double click, link-loss). Especially for the third option the permanent link with you phone (provided by this option) is necessary. "link-loss" is a bluetooth specification (https://developer.bluetooth.org/gatt/services/Pages/ServiceViewer.aspx?u=org.bluetooth.service.link_loss.xml). It means that if the link between the phone and the device is broken, the device is ringing (or whatever).
 
 ### ring your device
 Allows you to ring you device (after the bonding is done) until you click a second time to stop it. _(some devices stop alone after 20 seconds)_
