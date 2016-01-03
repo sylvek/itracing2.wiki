@@ -12,3 +12,5 @@ At this time, this device is "discoverable" by iTracing2.
 *Without bonded with your phone and after a while, the device power off alone with one bip off 1 second.*
 
 After, leaving iTracing2, if the "permanent/background link" is disabled, the device power off too.
+
+MLE-15 rings if the bluetooth connection is closed (not just lost). Ex. You power off your phone, or disable the bluetooth option on your phone. 
