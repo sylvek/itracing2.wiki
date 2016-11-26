@@ -15,6 +15,18 @@ $> fastlane android deploy keystore:${KEYSTORE_PATH} password:${KEYSTORE_PASSWOR
 $> echo "you have to deliver a keystore file and a json key file"
 ```
 
+without fastlane on your computer (but with rbenv)
+```
+$> # https://github.com/rbenv/rbenv#homebrew-on-mac-os-x
+$> brew install rbenv
+$> rbenv install -s
+$> ~/.rbenv/shims/gem install bundler
+$> bundler install --path .gem
+$> bundle update
+$> bundle exec fastlane android deploy keystore:${KEYSTORE_PATH} password:${KEYSTORE_PASSWORD}
+$> echo "you have to deliver a keystore file and a json key file"
+```
+
 # over Gradle
 
 Gradle construct the app'
