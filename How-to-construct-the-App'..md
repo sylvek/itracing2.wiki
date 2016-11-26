@@ -20,6 +20,7 @@ without fastlane on your computer (but with rbenv)
 $> # https://github.com/rbenv/rbenv#homebrew-on-mac-os-x
 $> brew install rbenv
 $> rbenv install -s
+$> rbenv rehash
 $> ~/.rbenv/shims/gem install bundler
 $> bundler install --path .gem
 $> bundle update
