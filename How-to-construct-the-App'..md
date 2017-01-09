@@ -32,5 +32,5 @@ $> echo "you have to deliver a keystore file and a json key file"
 
 Gradle construct the app'
 ```
-$> ./gradlew assembleRelease -Pkeystore=${KEYSTORE_PATH} -Ppassword=${KEYSTORE_PASSWORD}
+$> ./gradlew assembleRelease -PkeyStore=${KEYSTORE_PATH} -Ppassword=${KEYSTORE_PASSWORD}
 ```
