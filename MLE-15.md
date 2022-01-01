@@ -2,7 +2,7 @@
 
 ## Where to find it?
 
-http://www.ebay.fr/itm/401028221167 (note that, i'm not linked with ebay or this reseller)
+AliExpress/eBay
 
 ## How it works?
 
