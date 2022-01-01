@@ -2,8 +2,7 @@
 
 ## Where to find it?
 
-http://www.dhgate.com/product/on-sale-wireless-itag-self-portrait-anti/233923845.html
-(note that, i'm not linked with ebay or this reseller)
+sadly, nowhere :(
 
 ## How it works?
 
