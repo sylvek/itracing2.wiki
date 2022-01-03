@@ -22,6 +22,6 @@ Thanksfully, there is an another way.
 For each iTag, you can select a custom action.
 First of all, select "call an URL or an action" to the actions list, and set a custom string to the custom action input dialog box.
 
-For example, write "net.sylvek.itracing2.the-name-of-my-itag"
+For example, write `net.sylvek.itracing2.the-name-of-my-itag`
 
 And set the same string on Tasker 🙂 (see above)
