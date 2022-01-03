@@ -1,1 +1,0 @@
-feel free to participate and/or [donate (PayPal)](http://paypal.me/SylvainMaucourt)
